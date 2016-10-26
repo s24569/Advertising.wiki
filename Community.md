@@ -1,1 +1,1 @@
-# Community driven. From the ground up
+# Community driven from the ground up
