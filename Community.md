@@ -1,1 +1,1 @@
-# Community driven from the ground up
+# Community driven advertising
